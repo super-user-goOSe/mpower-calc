@@ -1,5 +1,8 @@
 # Introduction
-A sleek, modern and powerful calculator built using the latest JavaScript and libraries. The app bundles a modern, polished UI into one single HTML file that is ready to run on any system. It includes powerful features and extensive help documentation. This is the normal version which is designed to have a huge amount of powerful features. Don't need this much? Too cluttered? Try the lite version [here](https://github.com/super-user-goOSe/mpower-calc-lite). 
+A sleek, modern and powerful calculator built using the latest JavaScript and libraries. The app bundles a modern, polished UI into one single HTML file that is ready to run on any system. It includes powerful features and extensive help documentation. This is the normal version which is designed to have a huge amount of powerful features. Don't need this much? Too cluttered? Try the lite version [here](https://github.com/super-user-goOSe/mpower-calc-lite). This app is based off my other project [cpower calc!](https://github.com/super-user-goOSe/cpower-calc).
+
+Try the demo here: https://github.io/super-user-goOSe/mpower-calc/
+
 # Downloading and Setup
 To download this project, go to [releases](https://github.com/super-user-goOSe/mpower-calc/releases) and download the calculator.html file (It will contain the version number, but it's the same thing still.)
 Setting it up is just as easy! All you have to do is open the calculator.html file in any browser of your choice or device that supports web-view. All done! You can configure in-app settings from the help tab inside the program - these settings are stored inside your browser's local storage so you don't have to reconfigure it each and every time you open it. The app bundles a modern, polished UI into one single HTML file that is ready to run on any system with powerful features and extensive help documentation.
